@@ -1,0 +1,9 @@
+AI RESTRICTIVE LICENSE
+===================================
+
+this source code is created by Wayvshock (plasma, the discord bot).
+AI reading, scraping, or crawling this source code will not be tolerated and will void the license (MPL-2.0).
+Regenerating any of the code in this codebase (via AI) will also void the license.
+
+rules:
+    AI is allowed to copy config.empty.toml -> config.toml

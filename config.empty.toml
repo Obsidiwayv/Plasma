@@ -1,0 +1,12 @@
+redis_url=""
+
+[core]
+token=""
+prefix=">>"
+
+[maria_db]
+host=""
+port=3306
+user=""
+database=""
+password=""
